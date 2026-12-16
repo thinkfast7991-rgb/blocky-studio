@@ -1,0 +1,63 @@
+{
+  "names": ["main", "friend"],
+  "sfx": ["click", "whoosh"],
+  "endHoldFrames": 32,
+  "end": 0.0,
+  "endHoldFrames": 32,
+  "story": [
+    {
+      "id": "start",
+      "cue": 0,
+      "frames": 150,
+      "set": "DAY_SUN",
+      "actors": [
+        {
+          "character": "main",
+          "pos": [0, 0],
+          "yaw": 0,
+          "talk": [[0, 150]],
+          "path": [[0, 0], [150, 0]]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [0, 0, 12],
+            "target": [0, 0, 0]
+          }
+        ]
+      }
+    },
+    {
+      "id": "middle",
+      "cue": 150,
+      "frames": 150,
+      "set": "DAY_SUN",
+      "actors": [
+        {
+          "character": "friend",
+          "pos": [0, 0],
+          "yaw": 0,
+          "talk": [[0, 150]],
+          "path": [[0, 0], [150, 0]]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": 150,
+            "pos": [0, 0, 12],
+            "target": [0, 0, 0]
+          }
+        ]
+      }
+    }
+  ],
+  "width": 720,
+  "height": 960,
+  "fps": 30,
+  "audio": "sounds/test.wav"
+}
