@@ -1,0 +1,10 @@
+import { chromium } from 'playwright-core';
+const exe = 'C:/Users/OWNERS/Videos/YT Vids 2/blocky-studio/node_modules/.remotion/chrome-headless-shell/win64/chrome-headless-shell-win64/chrome-headless-shell.exe';
+console.log('launching', exe);
+const browser = await chromium.launch({ executablePath: exe, args: ['--no-sandbox','--disable-gpu'] });
+console.log('launched OK');
+const page = await browser.newPage();
+await page.setContent('<h1>ok</h1>');
+console.log('content:', await page.textContent('h1'));
+await browser.close();
+console.log('PLAYWRIGHT_OK');

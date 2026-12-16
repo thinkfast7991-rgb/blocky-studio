@@ -1,0 +1,682 @@
+[
+ {
+  "n": 1,
+  "id": "01_world",
+  "t": 0,
+  "dur": 2.7,
+  "line": "In this world, the floor catches fire at noon.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, whip-in, push-in 38 %"
+ },
+ {
+  "n": 2,
+  "id": "02_everyday",
+  "t": 2.7,
+  "dur": 2.4,
+  "line": "Every day at noon, the street turns to lava.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 30 %"
+ },
+ {
+  "n": 3,
+  "id": "03_bakers",
+  "t": 5.1,
+  "dur": 2.43,
+  "line": "You see, the bakers climb onto their counters.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 4,
+  "id": "04_postman",
+  "t": 7.53,
+  "dur": 1.87,
+  "line": "The postman climbs onto his bike.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 30 %"
+ },
+ {
+  "n": 5,
+  "id": "05_walls",
+  "t": 9.4,
+  "dur": 1.67,
+  "line": "Kids climb the walls of the school.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 6,
+  "id": "06_nobody",
+  "t": 11.07,
+  "dur": 1.53,
+  "line": "And nobody walks at noon.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 30 %"
+ },
+ {
+  "n": 7,
+  "id": "07_rule",
+  "t": 12.6,
+  "dur": 1.27,
+  "line": "There's only one rule.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 8,
+  "id": "08_never",
+  "t": 13.87,
+  "dur": 1.63,
+  "line": "Never touch the ground at noon.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 9,
+  "id": "09_weird",
+  "t": 15.5,
+  "dur": 1.4,
+  "line": "But here's the weird part.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 32 %"
+ },
+ {
+  "n": 10,
+  "id": "10_chimneys",
+  "t": 16.9,
+  "dur": 2.73,
+  "line": "The chimneys glow first, before any sound or smoke.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 35 %, shake"
+ },
+ {
+  "n": 11,
+  "id": "11_thin",
+  "t": 19.63,
+  "dur": 2.03,
+  "line": "Just a thin orange line along the roofs.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 28 %"
+ },
+ {
+  "n": 12,
+  "id": "12_barefoot",
+  "t": 21.67,
+  "dur": 1.73,
+  "line": "And me, I'm always barefoot.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 30 %"
+ },
+ {
+  "n": 13,
+  "id": "13_slippers",
+  "t": 23.4,
+  "dur": 2.23,
+  "line": "My slippers never survive a single summer.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 14,
+  "id": "14_mumthree",
+  "t": 25.63,
+  "dur": 1.47,
+  "line": "Mum bought me new ones three times.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 9 %"
+ },
+ {
+  "n": 15,
+  "id": "15_melted",
+  "t": 27.1,
+  "dur": 2.17,
+  "line": "They melted three times too.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 16,
+  "id": "16_sockless",
+  "t": 29.27,
+  "dur": 1.57,
+  "line": "Dad calls me Sockless.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 17,
+  "id": "17_everyone",
+  "t": 30.83,
+  "dur": 1.8,
+  "line": "Now everyone calls me Sockless.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 18,
+  "id": "18_dadline",
+  "t": 32.63,
+  "dur": 1.77,
+  "line": "But Dad always says one thing.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 19,
+  "id": "19_coldfet",
+  "t": 34.4,
+  "dur": 1.37,
+  "line": "Cold feet never burn.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 20,
+  "id": "20_understood",
+  "t": 35.77,
+  "dur": 1.6,
+  "line": "I never really understood that.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 21,
+  "id": "21_weather",
+  "t": 37.37,
+  "dur": 2.93,
+  "line": "I thought he just meant the weather, the way grown ups talk about winter.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 22,
+  "id": "22_socksdrawer",
+  "t": 40.3,
+  "dur": 2.17,
+  "line": "Mum says she has given up buying me socks.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 23,
+  "id": "23_ribbons",
+  "t": 42.47,
+  "dur": 1.7,
+  "line": "The drawer is full of ribbons now.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 24,
+  "id": "24_toast",
+  "t": 44.17,
+  "dur": 2.5,
+  "line": "Sister says I smell like toast after every noon.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 25,
+  "id": "25_born",
+  "t": 46.67,
+  "dur": 2.6,
+  "line": "Brother says I was probably born without shoes.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 26,
+  "id": "26_softer",
+  "t": 49.27,
+  "dur": 2.4,
+  "line": "I just walk softer than anyone else on our street.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 27,
+  "id": "27_tiptoe",
+  "t": 51.67,
+  "dur": 4.07,
+  "line": "The shopkeepers know my feet by the sound alone, tiptoe, tiptoe, every single morning.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 28,
+  "id": "28_hottest",
+  "t": 55.73,
+  "dur": 2.27,
+  "line": "Then came the hottest noon of the year.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 50 %"
+ },
+ {
+  "n": 29,
+  "id": "29_skywhite",
+  "t": 58,
+  "dur": 2.5,
+  "line": "The sky went white and the roofs glowed red above us.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "wide, push-in 28 %, shake"
+ },
+ {
+  "n": 30,
+  "id": "30_early",
+  "t": 60.5,
+  "dur": 1.37,
+  "line": "And the lava came early.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 33 %, shake"
+ },
+ {
+  "n": 31,
+  "id": "31_tenmin",
+  "t": 61.87,
+  "dur": 1.17,
+  "line": "Ten minutes early.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 32,
+  "id": "32_remyran",
+  "t": 63.03,
+  "dur": 1.6,
+  "line": "Remy ran for the baker's counter.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 33,
+  "id": "33_remymade",
+  "t": 64.63,
+  "dur": 1.13,
+  "line": "He made it easily.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 34,
+  "id": "34_ivy",
+  "t": 65.77,
+  "dur": 1.57,
+  "line": "Ivy jumped for the school wall.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, pan/whip"
+ },
+ {
+  "n": 35,
+  "id": "35_ivymade",
+  "t": 67.33,
+  "dur": 1.13,
+  "line": "She made it too.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 36,
+  "id": "36_bruno",
+  "t": 68.47,
+  "dur": 1.87,
+  "line": "Then Bruno threw his jacket down.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 34 %"
+ },
+ {
+  "n": 37,
+  "id": "37_stepped",
+  "t": 70.33,
+  "dur": 1.2,
+  "line": "He stepped right on it.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 38,
+  "id": "38_caught",
+  "t": 71.53,
+  "dur": 1.53,
+  "line": "It caught fire instantly.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %, shake"
+ },
+ {
+  "n": 39,
+  "id": "39_split",
+  "t": 73.07,
+  "dur": 1.57,
+  "line": "Then the ground split open.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 32 %, shake"
+ },
+ {
+  "n": 40,
+  "id": "40_under",
+  "t": 74.63,
+  "dur": 1.23,
+  "line": "Right under Little Brother.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 30 %"
+ },
+ {
+  "n": 41,
+  "id": "41_froze",
+  "t": 75.87,
+  "dur": 1.07,
+  "line": "He froze there.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 42,
+  "id": "42_nomove",
+  "t": 76.93,
+  "dur": 1.3,
+  "line": "He could not move at all.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 43,
+  "id": "43_smoking",
+  "t": 78.23,
+  "dur": 1.67,
+  "line": "His shoes were already smoking.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 44,
+  "id": "44_glanced",
+  "t": 79.9,
+  "dur": 1.53,
+  "line": "I glanced down at my feet.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 45,
+  "id": "45_burning",
+  "t": 81.43,
+  "dur": 3.6,
+  "line": "They were burning hot already, not from the lava, just from the bricks glowing under me.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 31 %, shake"
+ },
+ {
+  "n": 46,
+  "id": "46_understood2",
+  "t": 85.03,
+  "dur": 1.27,
+  "line": "That's when I understood.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 39 %"
+ },
+ {
+  "n": 47,
+  "id": "47_repeat",
+  "t": 86.3,
+  "dur": 1.37,
+  "line": "Cold feet never burn.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 48,
+  "id": "48_cold",
+  "t": 87.67,
+  "dur": 1.47,
+  "line": "Mine were cold that morning.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 30 %"
+ },
+ {
+  "n": 49,
+  "id": "49_shade",
+  "t": 89.13,
+  "dur": 2.9,
+  "line": "Because I had been barefoot at home all morning, in the shade.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 50,
+  "id": "50_warmfeet",
+  "t": 92.03,
+  "dur": 1.73,
+  "line": "The lava only takes warm feet.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 51,
+  "id": "51_stepdown",
+  "t": 93.77,
+  "dur": 1.37,
+  "line": "So I stepped down.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 34 %"
+ },
+ {
+  "n": 52,
+  "id": "52_streetstep",
+  "t": 95.13,
+  "dur": 1.3,
+  "line": "Straight onto the street.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 8 %, shake"
+ },
+ {
+  "n": 53,
+  "id": "53_sizzle",
+  "t": 96.43,
+  "dur": 0.83,
+  "line": "Sizzle.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 54,
+  "id": "54_nothing",
+  "t": 97.27,
+  "dur": 1.03,
+  "line": "Nothing happened.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 55,
+  "id": "55_around",
+  "t": 98.3,
+  "dur": 1.37,
+  "line": "The lava went around me.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 56,
+  "id": "56_notfood",
+  "t": 99.67,
+  "dur": 1.3,
+  "line": "Like I was not food.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 57,
+  "id": "57_notthere",
+  "t": 100.97,
+  "dur": 1.3,
+  "line": "Like I was not even there.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 58,
+  "id": "58_grabbed",
+  "t": 102.27,
+  "dur": 1.8,
+  "line": "I grabbed Little Brother by the arm.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 29 %"
+ },
+ {
+  "n": 59,
+  "id": "59_pulled",
+  "t": 104.07,
+  "dur": 1.83,
+  "line": "I pulled him up onto the baker's step.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 60,
+  "id": "60_onestep",
+  "t": 105.9,
+  "dur": 1.77,
+  "line": "One step, then another step.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 30 %"
+ },
+ {
+  "n": 61,
+  "id": "61_quiet",
+  "t": 107.67,
+  "dur": 2.07,
+  "line": "The whole street went quiet and watched us.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 62,
+  "id": "62_nomoved",
+  "t": 109.73,
+  "dur": 1.27,
+  "line": "Nobody moved at all.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 63,
+  "id": "63_clapped",
+  "t": 111,
+  "dur": 1.2,
+  "line": "Then Remy clapped.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 30 %"
+ },
+ {
+  "n": 64,
+  "id": "64_once",
+  "t": 112.2,
+  "dur": 0.47,
+  "line": "Just once.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 65,
+  "id": "65_everyclap",
+  "t": 112.67,
+  "dur": 2.13,
+  "line": "And everyone clapped after him.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 66,
+  "id": "66_shoesdoor",
+  "t": 114.8,
+  "dur": 3.13,
+  "line": "Now kids leave their shoes by the door at noon, on purpose.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 67,
+  "id": "67_notsockless",
+  "t": 117.93,
+  "dur": 2.1,
+  "line": "Now nobody calls me Sockless at noon.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 30 %"
+ },
+ {
+  "n": 68,
+  "id": "68_first",
+  "t": 120.03,
+  "dur": 1.9,
+  "line": "They call me first.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ }
+]

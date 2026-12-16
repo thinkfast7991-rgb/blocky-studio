@@ -1,0 +1,11 @@
+Bundling 6%
+C:\Users\OWNERS\Videos\YT Vids 2\blocky-studio\node_modules\@remotion\renderer\dist\browser\BrowserRunner.js:389
+            reject(new Errors_1.TimeoutError(`Timed out after ${timeout} ms while trying to connect to the browser! Chrome logged the following: ${stdioString}`));
+                   ^
+
+TimeoutError: Timed out after 25000 ms while trying to connect to the browser! Chrome logged the following: 
+    at Timeout.onTimeout (C:\Users\OWNERS\Videos\YT Vids 2\blocky-studio\node_modules\@remotion\renderer\dist\browser\BrowserRunner.js:389:20)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+
+Node.js v24.15.0
