@@ -1,0 +1,7 @@
+{
+  "speech_end": 0.9,
+  "words": [
+    {"w": "Hello", "t": 0.0, "end": 0.5},
+    {"w": "world", "t": 0.5, "end": 0.9}
+  ]
+}

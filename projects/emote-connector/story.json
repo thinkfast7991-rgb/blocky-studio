@@ -2,21 +2,20 @@
   "names": ["main", "friend"],
   "sfx": ["click", "whoosh"],
   "endHoldFrames": 32,
-  "end": 0.0,
-  "endHoldFrames": 32,
-  "story": [
+  "audio": "audio/narration.wav",
+  "shots": [
     {
       "id": "start",
       "cue": 0,
-      "frames": 150,
+      "look": "DAY_SUN",
       "set": "DAY_SUN",
       "actors": [
         {
           "character": "main",
           "pos": [0, 0],
           "yaw": 0,
-          "talk": [[0, 150]],
-          "path": [[0, 0], [150, 0]]
+          "talk": [0, 0],
+          "path": [{"f": 0, "pos": [0, 0]}, {"f": 149, "pos": [0, 0]}]
         }
       ],
       "camera": {
@@ -32,23 +31,23 @@
     },
     {
       "id": "middle",
-      "cue": 150,
-      "frames": 150,
+      "cue": 1,
+      "look": "DAY_SUN",
       "set": "DAY_SUN",
       "actors": [
         {
           "character": "friend",
           "pos": [0, 0],
           "yaw": 0,
-          "talk": [[0, 150]],
-          "path": [[0, 0], [150, 0]]
+          "talk": [1, 1],
+          "path": [{"f": 0, "pos": [0, 0]}, {"f": 149, "pos": [0, 0]}]
         }
       ],
       "camera": {
         "fov": 45,
         "keys": [
           {
-            "f": 150,
+            "f": 0,
             "pos": [0, 0, 12],
             "target": [0, 0, 0]
           }
@@ -58,6 +57,5 @@
   ],
   "width": 720,
   "height": 960,
-  "fps": 30,
-  "audio": "sounds/test.wav"
+  "fps": 30
 }
