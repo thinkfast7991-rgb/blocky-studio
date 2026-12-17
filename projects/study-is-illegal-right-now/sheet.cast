@@ -1,0 +1,58 @@
+{
+  "pip": {
+    "pos": [-2, -2],
+    "yaw": 0,
+    "clips": [
+      { "clip": "pointUp", "word": 11 }
+    ],
+    "faces": [
+      { "f": 0, "v": "neutralTalk" },
+      { "word": 14, "v": "angryTalk" }
+    ],
+    "prop": "spear"
+  },
+  "nana": {
+    "pos": [-3.5, -2],
+    "yaw": 25,
+    "clips": [
+      { "clip": "pointUp", "word": 55 }
+    ],
+    "faces": [
+      { "f": 0, "v": "neutralTalk" },
+      { "word": 59, "v": "angryTalk" }
+    ]
+  },
+  "friend": {
+    "pos": [1, -2],
+    "yaw": 15,
+    "clips": [
+      { "clip": "pointUp", "word": 14 }
+    ],
+    "faces": [
+      { "f": 0, "v": "neutralTalk" },
+      { "word": 14, "v": "angryTalk" }
+    ]
+  },
+  "bully": {
+    "pos": [2, -2],
+    "yaw": 75,
+    "clips": [
+      { "clip": "pointUp", "word": 14 }
+    ],
+    "faces": [
+      { "f": 0, "v": "neutralTalk" },
+      { "word": 14, "v": "angryTalk" }
+    ]
+  },
+  "teacher": {
+    "pos": [3, -2],
+    "yaw": 45,
+    "clips": [
+      { "clip": "pointUp", "word": 14 }
+    ],
+    "faces": [
+      { "f": 0, "v": "neutralTalk" },
+      { "word": 14, "v": "angryTalk" }
+    ]
+  }
+}
