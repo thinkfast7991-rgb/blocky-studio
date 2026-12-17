@@ -17,7 +17,7 @@ const SHEETS: [string, string, number, number, number][] = [
 export const Root: React.FC = () => (
   <>
     <Composition
-      id="Final" component={Final} fps={30} width={720} height={960} durationInFrames={30} defaultProps={SAMPLE}
+      id="Final" component={Final} fps={30} width={720} height={960} durationInFrames={frames(SAMPLE.shots)} defaultProps={SAMPLE}
       calculateMetadata={({ props }) => {
         const s = props.shots as unknown as { shots: { frames: number }[]; width?: number; height?: number };
         return { durationInFrames: frames(s), width: s.width ?? 720, height: s.height ?? 960 };
