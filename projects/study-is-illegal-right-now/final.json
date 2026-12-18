@@ -8,6 +8,11 @@
     "id": "1_premise",
     "frames": 52,
     "set": "fireStreet",
+    "setParams": {
+     "houses": {
+      "lit": 0.6
+     }
+    },
     "look": "DUSK_MAGENTA",
     "actors": [
      {
@@ -100,6 +105,11 @@
     "id": "2_books_burned",
     "frames": 88,
     "set": "fireStreet",
+    "setParams": {
+     "houses": {
+      "lit": 0.6
+     }
+    },
     "look": "DUSK_MAGENTA",
     "actors": [
      {
@@ -209,7 +219,12 @@
     "id": "3_government",
     "frames": 99,
     "set": "tabletPlaza",
-    "look": "DAY_SUN",
+    "setParams": {
+     "houses": {
+      "lit": 0.6
+     }
+    },
+    "look": "DUSK_MAGENTA",
     "actors": [
      {
       "character": "teacher",
@@ -418,7 +433,7 @@
       "clips": [
        {
         "clip": "pointUp",
-        "at": 31
+        "at": -181
        }
       ],
       "faces": [
@@ -427,8 +442,8 @@
         "v": "neutralTalk"
        },
        {
-        "f": 31,
-        "v": "happyArcs"
+        "f": -144,
+        "v": "angryTalk"
        }
       ],
       "talk": [
@@ -555,7 +570,7 @@
       "faces": [
        {
         "f": 0,
-        "v": "smug"
+        "v": "blank"
        },
        {
         "f": 50,
@@ -653,7 +668,7 @@
    {
     "id": "6_weird_part",
     "frames": 24,
-    "set": "tabletPlaza",
+    "set": "fireCourtyard",
     "look": "DUSK_MAGENTA",
     "actors": [
      {
@@ -857,7 +872,7 @@
    {
     "id": "8_turn",
     "frames": 34,
-    "set": "tabletPlaza",
+    "set": "fireCourtyard",
     "look": "NIGHT_EMBER",
     "actors": [
      {
@@ -1061,7 +1076,7 @@
    {
     "id": "14_dad_keepsake",
     "frames": 78,
-    "set": "tabletPlaza",
+    "set": "fireCourtyard",
     "look": "DUSK_MAGENTA",
     "actors": [
      {
@@ -1149,7 +1164,7 @@
    {
     "id": "15_burned",
     "frames": 95,
-    "set": "tabletPlaza",
+    "set": "fireCourtyard",
     "look": "NIGHT_EMBER",
     "actors": [
      {
@@ -1254,7 +1269,7 @@
    {
     "id": "16_fire_trucks",
     "frames": 231,
-    "set": "tabletPlaza",
+    "set": "fireCourtyard",
     "look": "NIGHT_EMBER",
     "actors": [
      {
@@ -1635,7 +1650,7 @@
    {
     "id": "18_up_up_up",
     "frames": 130,
-    "set": "tabletPlaza",
+    "set": "fireCourtyard",
     "look": "NIGHT_EMBER",
     "actors": [
      {
@@ -1770,7 +1785,7 @@
    {
     "id": "20_grabbed_books",
     "frames": 77,
-    "set": "tabletPlaza",
+    "set": "fireCourtyard",
     "look": "NIGHT_EMBER",
     "actors": [
      {
@@ -2138,7 +2153,7 @@
    {
     "id": "24_reads_light",
     "frames": 2535,
-    "set": "tabletPlaza",
+    "set": "kitchen",
     "look": "DUSK_MAGENTA",
     "actors": [
      {

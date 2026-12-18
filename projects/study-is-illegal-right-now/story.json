@@ -16,12 +16,19 @@
       "set": "fireStreet",
       "look": "DUSK_MAGENTA",
       "shadow": { "focus": [-2, 0, -8], "extent": 40 },
+      "setParams": { "houses": { "lit": 0.6 } },
       "actors": [
         {
           "character": "pip",
-          "pos": [-3.5, -2],
+          "pos": [
+            -3.5,
+            -2
+          ],
           "yaw": 25,
-          "faces": [{ "f": 0, "v": "neutralTalk" }, { "word": 2, "v": "neutralTalk" }],
+          "faces": [
+            { "f": 0, "v": "neutralTalk" },
+            { "word": 2, "v": "neutralTalk" }
+          ],
           "talk": true
         }
       ],
@@ -39,12 +46,19 @@
       "set": "fireStreet",
       "look": "DUSK_MAGENTA",
       "shadow": { "focus": [-2, 0, -8], "extent": 40 },
+      "setParams": { "houses": { "lit": 0.6 } },
       "actors": [
         {
           "character": "pip",
-          "pos": [-3.5, -2],
+          "pos": [
+            -3.5,
+            -2
+          ],
           "yaw": 25,
-          "faces": [{ "f": 0, "v": "neutralTalk" }, { "word": 7, "v": "angryTalk" }],
+          "faces": [
+            { "f": 0, "v": "neutralTalk" },
+            { "word": 7, "v": "angryTalk" }
+          ],
           "talk": true
         }
       ],
@@ -63,8 +77,9 @@
       "id": "3_government",
       "cue": 12,
       "set": "tabletPlaza",
-      "look": "DAY_SUN",
+      "look": "DUSK_MAGENTA",
       "shadow": { "focus": [-4, 0, -30], "extent": 70 },
+      "setParams": { "houses": { "lit": 0.6 } },
       "actors": [
         {
           "character": "teacher",
@@ -123,8 +138,13 @@
           "character": "nana",
           "pos": [-4, -3],
           "yaw": 40,
-          "faces": [{ "f": 0, "v": "neutralTalk" }, { "word": 25, "v": "happyArcs" }],
-          "clips": [{ "clip": "pointUp", "word": 25 }],
+          "clips": [
+            { "clip": "pointUp", "word": 11 }
+          ],
+          "faces": [
+            { "f": 0, "v": "neutralTalk" },
+            { "word": 14, "v": "angryTalk" }
+          ],
           "talk": true
         }
       ],
@@ -154,7 +174,7 @@
           "character": "pip",
           "pos": [-3.5, -5.8],
           "yaw": 60,
-          "faces": [{ "f": 0, "v": "smug" }, { "word": 36, "v": "angryTalk" }],
+          "faces": [{ "f": 0, "v": "blank" }, { "word": 36, "v": "angryTalk" }],
           "talk": true
         }
       ],
@@ -169,7 +189,7 @@
     {
       "id": "6_weird_part",
       "cue": 40,
-      "set": "tabletPlaza",
+      "set": "fireCourtyard",
       "look": "DUSK_MAGENTA",
       "shadow": { "focus": [-2, 0, -12], "extent": 30 },
       "actors": [
@@ -223,7 +243,7 @@
     {
       "id": "8_turn",
       "cue": 50,
-      "set": "tabletPlaza",
+      "set": "fireCourtyard",
       "look": "NIGHT_EMBER",
       "shadow": { "focus": [-2, 0, -8], "extent": 40 },
       "actors": [
@@ -272,7 +292,7 @@
     {
       "id": "14_dad_keepsake",
       "cue": 62,
-      "set": "tabletPlaza",
+      "set": "fireCourtyard",
       "look": "DUSK_MAGENTA",
       "shadow": { "focus": [-2, 0, -12], "extent": 30 },
       "actors": [
@@ -295,7 +315,7 @@
     {
       "id": "15_burned",
       "cue": 68,
-      "set": "tabletPlaza",
+      "set": "fireCourtyard",
       "look": "NIGHT_EMBER",
       "shadow": { "focus": [-2, 0, -8], "extent": 40 },
       "actors": [
@@ -322,7 +342,7 @@
     {
       "id": "16_fire_trucks",
       "cue": 74,
-      "set": "tabletPlaza",
+      "set": "fireCourtyard",
       "look": "NIGHT_EMBER",
       "shadow": { "focus": [-4, 0, -30], "extent": 70 },
       "actors": [
@@ -406,7 +426,7 @@
     {
       "id": "18_up_up_up",
       "cue": 104,
-      "set": "tabletPlaza",
+      "set": "fireCourtyard",
       "look": "NIGHT_EMBER",
       "shadow": { "focus": [-2, 0, -8], "extent": 40 },
       "actors": [
@@ -434,7 +454,7 @@
     {
       "id": "20_grabbed_books",
       "cue": 116,
-      "set": "tabletPlaza",
+      "set": "fireCourtyard",
       "look": "NIGHT_EMBER",
       "shadow": { "focus": [-2, 0, -8], "extent": 40 },
       "actors": [
@@ -530,7 +550,7 @@
     {
       "id": "24_reads_light",
       "cue": 139,
-      "set": "tabletPlaza",
+      "set": "kitchen",
       "look": "DUSK_MAGENTA",
       "shadow": { "focus": [-2, 0, -12], "extent": 30 },
       "actors": [
