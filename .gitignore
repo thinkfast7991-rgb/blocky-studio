@@ -3,6 +3,7 @@ out/
 .venv/
 projects/*/final.json
 !projects/study-is-illegal-right-now/final.json
+!projects/school-is-illegal/final.json
 projects/*/sheet.json
 projects/*/storyboard.json
 lab/target/target_sheet.jpg
