@@ -8,11 +8,6 @@
     "id": "1_premise",
     "frames": 52,
     "set": "fireStreet",
-    "setParams": {
-     "houses": {
-      "lit": 0.6
-     }
-    },
     "look": "DUSK_MAGENTA",
     "actors": [
      {
@@ -105,11 +100,6 @@
     "id": "2_books_burned",
     "frames": 88,
     "set": "fireStreet",
-    "setParams": {
-     "houses": {
-      "lit": 0.6
-     }
-    },
     "look": "DUSK_MAGENTA",
     "actors": [
      {
@@ -219,12 +209,7 @@
     "id": "3_government",
     "frames": 99,
     "set": "tabletPlaza",
-    "setParams": {
-     "houses": {
-      "lit": 0.6
-     }
-    },
-    "look": "DUSK_MAGENTA",
+    "look": "DAY_SUN",
     "actors": [
      {
       "character": "teacher",
@@ -240,7 +225,7 @@
        },
        {
         "f": 117,
-        "v": "bigSmile"
+        "v": "bigHappy"
        }
       ],
       "talk": [
@@ -346,7 +331,7 @@
        },
        {
         "f": 18,
-        "v": "bigSmile"
+        "v": "bigHappy"
        }
       ],
       "talk": [
@@ -433,7 +418,7 @@
       "clips": [
        {
         "clip": "pointUp",
-        "at": -181
+        "at": 31
        }
       ],
       "faces": [
@@ -442,8 +427,8 @@
         "v": "neutralTalk"
        },
        {
-        "f": -144,
-        "v": "angryTalk"
+        "f": 31,
+        "v": "happyArcs"
        }
       ],
       "talk": [
@@ -570,7 +555,7 @@
       "faces": [
        {
         "f": 0,
-        "v": "blank"
+        "v": "smug"
        },
        {
         "f": 50,
@@ -668,7 +653,7 @@
    {
     "id": "6_weird_part",
     "frames": 24,
-    "set": "fireCourtyard",
+    "set": "tabletPlaza",
     "look": "DUSK_MAGENTA",
     "actors": [
      {
@@ -778,7 +763,7 @@
        },
        {
         "f": 13,
-        "v": "bigSmile"
+        "v": "bigHappy"
        }
       ],
       "talk": [
@@ -872,7 +857,7 @@
    {
     "id": "8_turn",
     "frames": 34,
-    "set": "fireCourtyard",
+    "set": "tabletPlaza",
     "look": "NIGHT_EMBER",
     "actors": [
      {
@@ -1076,7 +1061,7 @@
    {
     "id": "14_dad_keepsake",
     "frames": 78,
-    "set": "fireCourtyard",
+    "set": "tabletPlaza",
     "look": "DUSK_MAGENTA",
     "actors": [
      {
@@ -1089,7 +1074,7 @@
       "faces": [
        {
         "f": 0,
-        "v": "bigSmile"
+        "v": "bigHappy"
        }
       ],
       "talk": [
@@ -1164,7 +1149,7 @@
    {
     "id": "15_burned",
     "frames": 95,
-    "set": "fireCourtyard",
+    "set": "tabletPlaza",
     "look": "NIGHT_EMBER",
     "actors": [
      {
@@ -1269,7 +1254,7 @@
    {
     "id": "16_fire_trucks",
     "frames": 231,
-    "set": "fireCourtyard",
+    "set": "tabletPlaza",
     "look": "NIGHT_EMBER",
     "actors": [
      {
@@ -1431,7 +1416,7 @@
        },
        {
         "f": 17,
-        "v": "bigSmile"
+        "v": "bigHappy"
        }
       ],
       "talk": [
@@ -1650,7 +1635,7 @@
    {
     "id": "18_up_up_up",
     "frames": 130,
-    "set": "fireCourtyard",
+    "set": "tabletPlaza",
     "look": "NIGHT_EMBER",
     "actors": [
      {
@@ -1785,7 +1770,7 @@
    {
     "id": "20_grabbed_books",
     "frames": 77,
-    "set": "fireCourtyard",
+    "set": "tabletPlaza",
     "look": "NIGHT_EMBER",
     "actors": [
      {
@@ -1994,7 +1979,7 @@
       "faces": [
        {
         "f": 0,
-        "v": "bigSmile"
+        "v": "bigHappy"
        }
       ],
       "talk": [
@@ -2082,7 +2067,7 @@
       "faces": [
        {
         "f": 0,
-        "v": "bigSmile"
+        "v": "bigHappy"
        }
       ],
       "talk": [
@@ -2153,7 +2138,7 @@
    {
     "id": "24_reads_light",
     "frames": 2535,
-    "set": "kitchen",
+    "set": "tabletPlaza",
     "look": "DUSK_MAGENTA",
     "actors": [
      {
@@ -2166,7 +2151,7 @@
       "faces": [
        {
         "f": 0,
-        "v": "bigSmile"
+        "v": "bigHappy"
        }
       ],
       "talk": [
