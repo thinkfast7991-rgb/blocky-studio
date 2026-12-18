@@ -1,10 +1,10 @@
 {
   "pip": {
     "skin": "#d9a27a",
-    "hair": { "style": "bun", "color": "#2a6f6a" },
+    "hair": { "style": "spikyTop", "color": "#2a6f6a" },
     "outfit": {
-      "torso": { "kind": "plain", "color": "#f2c230" },
-      "sleeves": { "color": "#f2c230", "cuff": "#2b3a67" },
+      "torso": { "kind": "plain", "color": "#2a6f6a" },
+      "sleeves": { "color": "#2b3a67", "cuff": "#2b3a67" },
       "legs": { "color": "#2b3a67", "shoes": "#141826" }
     }
   },

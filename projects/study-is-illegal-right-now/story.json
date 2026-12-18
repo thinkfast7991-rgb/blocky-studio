@@ -1,5 +1,5 @@
 {
-  "audio": "audio/narration_tight.wav",
+  "audio": "audio/narration.wav",
   "names": [
     "Protagonist",
     "Nana",
@@ -84,7 +84,7 @@
       }
     },
     {
-      "id": "4_you_see",
+      "id": "3_you_see",
       "cue": 18,
       "set": "city",
       "look": "DUSK_MAGENTA",
@@ -107,7 +107,7 @@
       }
     },
     {
-      "id": "5_joking",
+      "id": "4_yoking",
       "cue": 23,
       "set": "kitchen",
       "look": "INTERIOR_NEUTRAL",
