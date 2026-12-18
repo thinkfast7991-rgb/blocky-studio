@@ -1,0 +1,7 @@
+{
+  "pip": { "skin": "#d9a27a", "hair": { "style": "spikyTop", "color": "#5a3a20" }, "outfit": { "torso": { "kind": "plain", "color": "#0a0a0a" }, "sleeves": { "color": "#0a0a0a", "cuff": "#ffffff" }, "legs": { "color": "#0a0a0a", "shoes": "#ffffff" } } },
+  "grandfather": { "skin": "#b98562", "hair": { "style": "tufts", "color": "#e6e2da" }, "outfit": { "torso": { "kind": "stripes", "color": "#6a3a2a", "color2": "#e8d8f0", "bands": 6 }, "sleeves": { "color": "#ffffff" }, "legs": { "color": "#1a1a1a", "shoes": "#ffffff" } } },
+  "mayor": { "skin": "#f0d0b0", "hair": { "style": "spikyTop", "color": "#2a2a2a" }, "outfit": { "torso": { "kind": "coat", "color": "#3a3a3a", "trim": "#5a5a5a" }, "sleeves": { "color": "#3a3a3a" }, "legs": { "color": "#2a2a2a", "shoes": "#4a4a4a" } } },
+  "police": { "skin": "#8a5a3a", "hair": { "style": "bald", "color": "#8a5a3a" }, "outfit": { "torso": { "kind": "plain", "color": "#1a4a6a" }, "sleeves": { "color": "#1a4a6a" }, "legs": { "color": "#0a2a4a", "shoes": "#000000" } } },
+  "child": { "skin": "#f0d0b0", "hair": { "style": "bob", "color": "#f4f2ee" }, "outfit": { "torso": { "kind": "plain", "color": "#1a4a6a" }, "sleeves": { "color": "#1a4a6a", "length": 0.4 }, "legs": { "color": "#0a2a4a", "shoes": "#ffffff" } } }
+}
