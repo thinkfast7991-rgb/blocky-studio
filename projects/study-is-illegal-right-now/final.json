@@ -208,8 +208,8 @@
    {
     "id": "3_government",
     "frames": 99,
-    "set": "city",
-    "look": "DUSK_MAGENTA",
+    "set": "tabletPlaza",
+    "look": "DAY_SUN",
     "actors": [
      {
       "character": "teacher",
@@ -314,7 +314,7 @@
    {
     "id": "3_you_see",
     "frames": 61,
-    "set": "city",
+    "set": "tabletPlaza",
     "look": "DUSK_MAGENTA",
     "actors": [
      {
@@ -955,7 +955,7 @@
    {
     "id": "13_library",
     "frames": 70,
-    "set": "city",
+    "set": "tabletPlaza",
     "look": "NIGHT_EMBER",
     "actors": [
      {
@@ -1254,7 +1254,7 @@
    {
     "id": "16_fire_trucks",
     "frames": 231,
-    "set": "city",
+    "set": "tabletPlaza",
     "look": "NIGHT_EMBER",
     "actors": [
      {
@@ -1864,7 +1864,7 @@
    {
     "id": "22_town_staring",
     "frames": 47,
-    "set": "city",
+    "set": "tabletPlaza",
     "look": "NIGHT_EMBER",
     "actors": [
      {
@@ -1966,7 +1966,7 @@
    {
     "id": "23_child",
     "frames": 73,
-    "set": "city",
+    "set": "tabletPlaza",
     "look": "NIGHT_EMBER",
     "actors": [
      {
@@ -2054,7 +2054,7 @@
    {
     "id": "24_coda",
     "frames": 74,
-    "set": "city",
+    "set": "tabletPlaza",
     "look": "DUSK_MAGENTA",
     "actors": [
      {

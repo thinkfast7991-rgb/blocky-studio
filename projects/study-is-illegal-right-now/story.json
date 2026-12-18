@@ -62,8 +62,8 @@
     {
       "id": "3_government",
       "cue": 12,
-      "set": "city",
-      "look": "DUSK_MAGENTA",
+      "set": "tabletPlaza",
+      "look": "DAY_SUN",
       "shadow": { "focus": [-4, 0, -30], "extent": 70 },
       "actors": [
         {
@@ -86,7 +86,7 @@
     {
       "id": "3_you_see",
       "cue": 18,
-      "set": "city",
+      "set": "tabletPlaza",
       "look": "DUSK_MAGENTA",
       "shadow": { "focus": [-4, 0, -30], "extent": 70 },
       "actors": [
@@ -248,7 +248,7 @@
     {
       "id": "13_library",
       "cue": 56,
-      "set": "city",
+      "set": "tabletPlaza",
       "look": "NIGHT_EMBER",
       "shadow": { "focus": [-4, 0, -30], "extent": 70 },
       "actors": [
@@ -322,7 +322,7 @@
     {
       "id": "16_fire_trucks",
       "cue": 74,
-      "set": "city",
+      "set": "tabletPlaza",
       "look": "NIGHT_EMBER",
       "shadow": { "focus": [-4, 0, -30], "extent": 70 },
       "actors": [
@@ -458,7 +458,7 @@
     {
       "id": "22_town_staring",
       "cue": 122,
-      "set": "city",
+      "set": "tabletPlaza",
       "look": "NIGHT_EMBER",
       "shadow": { "focus": [-4, 0, -30], "extent": 90 },
       "actors": [
@@ -484,7 +484,7 @@
     {
       "id": "23_child",
       "cue": 128,
-      "set": "city",
+      "set": "tabletPlaza",
       "look": "NIGHT_EMBER",
       "shadow": { "focus": [-4, 0, -30], "extent": 90 },
       "actors": [
@@ -507,7 +507,7 @@
     {
       "id": "24_coda",
       "cue": 134,
-      "set": "city",
+      "set": "tabletPlaza",
       "look": "DUSK_MAGENTA",
       "shadow": { "focus": [-4, 0, -30], "extent": 90 },
       "actors": [
