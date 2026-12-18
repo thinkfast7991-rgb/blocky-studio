@@ -2,7 +2,7 @@ import React from "react";
 import { Composition } from "remotion";
 import { CanvasHost } from "./remotion/CanvasHost";
 import { Final, type FinalProps } from "./remotion/Final";
-import studyFinal from "../projects/study-is-illegal-right-now/final.json";
+import studyFinal from "../projects/school-is-illegal/final.json";
 
 const frames = (file: { shots: { frames: number }[] }) => file.shots.reduce((n, s) => n + s.frames, 0);
 const SAMPLE = studyFinal as unknown as FinalProps;

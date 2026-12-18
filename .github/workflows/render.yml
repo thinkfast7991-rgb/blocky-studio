@@ -51,6 +51,7 @@ jobs:
             --gl=swangle \
             --override-width 1080 \
             --override-height 1920 \
+            --props projects/school-is-illegal/final.json \
             --overwrite
 
       - name: Upload MP4 artifact
