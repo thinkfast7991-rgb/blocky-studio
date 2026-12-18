@@ -169,7 +169,7 @@
     {
       "id": "6_weird_part",
       "cue": 40,
-      "set": "house",
+      "set": "tabletPlaza",
       "look": "DUSK_MAGENTA",
       "shadow": { "focus": [-2, 0, -12], "extent": 30 },
       "actors": [
@@ -223,7 +223,7 @@
     {
       "id": "8_turn",
       "cue": 50,
-      "set": "school",
+      "set": "tabletPlaza",
       "look": "NIGHT_EMBER",
       "shadow": { "focus": [-2, 0, -8], "extent": 40 },
       "actors": [
@@ -272,7 +272,7 @@
     {
       "id": "14_dad_keepsake",
       "cue": 62,
-      "set": "house",
+      "set": "tabletPlaza",
       "look": "DUSK_MAGENTA",
       "shadow": { "focus": [-2, 0, -12], "extent": 30 },
       "actors": [
@@ -295,7 +295,7 @@
     {
       "id": "15_burned",
       "cue": 68,
-      "set": "school",
+      "set": "tabletPlaza",
       "look": "NIGHT_EMBER",
       "shadow": { "focus": [-2, 0, -8], "extent": 40 },
       "actors": [
@@ -406,7 +406,7 @@
     {
       "id": "18_up_up_up",
       "cue": 104,
-      "set": "school",
+      "set": "tabletPlaza",
       "look": "NIGHT_EMBER",
       "shadow": { "focus": [-2, 0, -8], "extent": 40 },
       "actors": [
@@ -434,7 +434,7 @@
     {
       "id": "20_grabbed_books",
       "cue": 116,
-      "set": "school",
+      "set": "tabletPlaza",
       "look": "NIGHT_EMBER",
       "shadow": { "focus": [-2, 0, -8], "extent": 40 },
       "actors": [
@@ -530,7 +530,7 @@
     {
       "id": "24_reads_light",
       "cue": 139,
-      "set": "house",
+      "set": "tabletPlaza",
       "look": "DUSK_MAGENTA",
       "shadow": { "focus": [-2, 0, -12], "extent": 30 },
       "actors": [

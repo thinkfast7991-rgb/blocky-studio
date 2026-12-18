@@ -653,7 +653,7 @@
    {
     "id": "6_weird_part",
     "frames": 24,
-    "set": "house",
+    "set": "tabletPlaza",
     "look": "DUSK_MAGENTA",
     "actors": [
      {
@@ -857,7 +857,7 @@
    {
     "id": "8_turn",
     "frames": 34,
-    "set": "school",
+    "set": "tabletPlaza",
     "look": "NIGHT_EMBER",
     "actors": [
      {
@@ -1061,7 +1061,7 @@
    {
     "id": "14_dad_keepsake",
     "frames": 78,
-    "set": "house",
+    "set": "tabletPlaza",
     "look": "DUSK_MAGENTA",
     "actors": [
      {
@@ -1149,7 +1149,7 @@
    {
     "id": "15_burned",
     "frames": 95,
-    "set": "school",
+    "set": "tabletPlaza",
     "look": "NIGHT_EMBER",
     "actors": [
      {
@@ -1635,7 +1635,7 @@
    {
     "id": "18_up_up_up",
     "frames": 130,
-    "set": "school",
+    "set": "tabletPlaza",
     "look": "NIGHT_EMBER",
     "actors": [
      {
@@ -1770,7 +1770,7 @@
    {
     "id": "20_grabbed_books",
     "frames": 77,
-    "set": "school",
+    "set": "tabletPlaza",
     "look": "NIGHT_EMBER",
     "actors": [
      {
@@ -2138,7 +2138,7 @@
    {
     "id": "24_reads_light",
     "frames": 2535,
-    "set": "house",
+    "set": "tabletPlaza",
     "look": "DUSK_MAGENTA",
     "actors": [
      {
