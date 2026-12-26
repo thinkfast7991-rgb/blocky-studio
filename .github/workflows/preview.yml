@@ -1,0 +1,72 @@
+name: Preview stills
+
+# Cloud preview: renders a Remotion composition (Final by default) as a numbered image sequence
+# with the CPU renderer, so no frames are rendered on the local machine.
+
+on:
+  workflow_dispatch:
+    inputs:
+      props:
+        description: Path to a props JSON (e.g. projects/reading-is-illegal/storyboard.json)
+        default: projects/reading-is-illegal/storyboard.json
+      frames:
+        description: Frame range (e.g. 0-16) or empty for all
+        default: ""
+      out_name:
+        description: Output folder name under out/
+        default: preview
+      comp:
+        description: Composition id
+        default: Final
+      scale:
+        description: Output scale (0.5 = half size)
+        default: "0.5"
+
+jobs:
+  stills:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install headless Chromium system libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            ffmpeg libnss3 libatk-bridge2.0-0 libatk1.0-0 libcups2 libdrm2 libgbm1 libgtk-3-0 \
+            libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libxkbcommon0 libxss1 libxtst6 \
+            libasound2t64 libpangocairo-1.0-0 libpango-1.0-0 libcairo2 fonts-liberation libudev1
+
+      - name: Install project dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Render image sequence
+        shell: bash
+        env:
+          PROPS: ${{ inputs.props }}
+          FRAMES: ${{ inputs.frames }}
+          OUT: ${{ inputs.out_name }}
+          COMP: ${{ inputs.comp }}
+          SCALE: ${{ inputs.scale }}
+        run: |
+          EXTRA=""
+          if [ -n "$FRAMES" ]; then EXTRA="--frames=${FRAMES}"; fi
+          npx remotion render src/index.ts "${COMP}" "out/${OUT}" \
+            --props="${PROPS}" \
+            --sequence --image-format=jpeg \
+            --gl=swangle --concurrency=2 --timeout=180000 --scale="${SCALE}" \
+            $EXTRA --overwrite
+          ls -la "out/${OUT}" | head -20
+
+      - name: Upload frames
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.out_name }}
+          path: out/${{ inputs.out_name }}
+          retention-days: 14
+          compression-level: 0

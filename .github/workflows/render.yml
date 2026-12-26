@@ -1,13 +1,83 @@
 name: Render Remotion video
 
+# Cloud render of a project's final.json on GitHub runners, split into parallel frame-range
+# chunks (each runner renders its own frame range, a last job concatenates them and muxes
+# the pre-mixed audio). Start from the Actions tab ("Run workflow") or by pushing to main.
+
 on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      project:
+        description: Project folder under projects/
+        default: reading-is-illegal
+      chunks:
+        description: Parallel runner jobs (1-20)
+        default: "12"
+      frame_start:
+        description: First frame (empty = 0)
+        default: ""
+      frame_end:
+        description: Last frame, inclusive (empty = last frame of the video)
+        default: ""
+      label:
+        description: Output name suffix (empty = project name)
+        default: ""
+      width:
+        description: Output width override (empty = final.json width)
+        default: ""
+      height:
+        description: Output height override (empty = final.json height)
+        default: ""
 
 jobs:
-  render:
+  plan:
     runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.split.outputs.matrix }}
+      audio: ${{ steps.split.outputs.audio }}
+      name: ${{ steps.split.outputs.name }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Split the frame range into chunks
+        id: split
+        shell: bash
+        env:
+          PROJECT: ${{ inputs.project || 'reading-is-illegal' }}
+          CHUNKS: ${{ inputs.chunks || '12' }}
+          FRAME_START: ${{ inputs.frame_start }}
+          FRAME_END: ${{ inputs.frame_end }}
+          LABEL: ${{ inputs.label }}
+        run: |
+          python3 - <<'PY'
+          import json, os, math
+          project = os.environ["PROJECT"]
+          chunks = max(1, min(20, int(os.environ["CHUNKS"])))
+          final = json.load(open(f"projects/{project}/final.json", encoding="utf-8"))
+          total = sum(s["frames"] for s in final["shots"]["shots"])
+          a = int(os.environ["FRAME_START"]) if os.environ["FRAME_START"].strip() else 0
+          b = int(os.environ["FRAME_END"]) if os.environ["FRAME_END"].strip() else total - 1
+          a = max(0, min(total - 1, a)); b = max(a, min(total - 1, b))
+          n = b - a + 1
+          k = min(chunks, n)
+          inc = [{"index": i, "from": a + (n * i) // k, "to": a + (n * (i + 1)) // k - 1} for i in range(k)]
+          name = os.environ["LABEL"].strip() or project
+          audio = final.get("audio", "")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+              f.write("matrix=" + json.dumps({"include": inc}) + "\n")
+              f.write("audio=" + audio + "\n")
+              f.write("name=" + name + "\n")
+          print(f"project={project} total={total} rendering {a}..{b} ({n} frames) in {k} chunks; audio={audio}; name={name}")
+          PY
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
     steps:
       - uses: actions/checkout@v4
 
@@ -35,7 +105,7 @@ jobs:
             libxkbcommon0 \
             libxss1 \
             libxtst6 \
-            libasound2 \
+            libasound2t64 \
             libpangocairo-1.0-0 \
             libpango-1.0-0 \
             libcairo2 \
@@ -43,20 +113,80 @@ jobs:
             libudev1
 
       - name: Install project dependencies
-        run: npm ci
+        run: npm ci --no-audit --no-fund
 
-      - name: Render Remotion composition (1080x1920 Shorts)
+      - name: Render chunk ${{ matrix.index }} (frames ${{ matrix.from }}-${{ matrix.to }})
+        shell: bash
+        env:
+          PROJECT: ${{ inputs.project || 'reading-is-illegal' }}
+          FROM: ${{ matrix.from }}
+          TO: ${{ matrix.to }}
+          INDEX: ${{ matrix.index }}
+          WIDTH: ${{ inputs.width }}
+          HEIGHT: ${{ inputs.height }}
         run: |
-          npx remotion render src/index.ts Final out/study-is-illegal-short.mp4 \
+          EXTRA=""
+          if [ -n "$WIDTH" ] && [ -n "$HEIGHT" ]; then EXTRA="--override-width $WIDTH --override-height $HEIGHT"; fi
+          npx remotion render src/index.ts Final "out/chunk_${INDEX}.mp4" \
+            --frames="${FROM}-${TO}" \
             --gl=swangle \
-            --override-width 1080 \
-            --override-height 1920 \
-            --props projects/school-is-illegal/final.json \
+            --props="projects/${PROJECT}/final.json" \
+            --muted \
+            --codec=h264 \
+            --crf=18 \
+            --concurrency=2 \
+            --timeout=180000 \
+            $EXTRA \
             --overwrite
+
+      - name: Upload chunk ${{ matrix.index }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.index }}
+          path: out/chunk_${{ matrix.index }}.mp4
+          retention-days: 3
+          compression-level: 0
+
+  stitch:
+    needs: [plan, render]
+    if: ${{ needs.render.result == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Download chunks
+        uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: out/chunks
+          merge-multiple: true
+
+      - name: Join chunks and mux audio
+        shell: bash
+        env:
+          AUDIO: ${{ needs.plan.outputs.audio }}
+          NAME: ${{ needs.plan.outputs.name }}
+        run: |
+          ls -la out/chunks
+          n=$(ls out/chunks/chunk_*.mp4 | wc -l)
+          : > out/list.txt
+          for i in $(seq 0 $((n - 1))); do echo "file 'chunks/chunk_${i}.mp4'" >> out/list.txt; done
+          cat out/list.txt
+          ffmpeg -y -v warning -stats -f concat -safe 0 -i out/list.txt -i "public/${AUDIO}" \
+            -map 0:v:0 -map 1:a:0 \
+            -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p \
+            -c:a aac -b:a 192k -ac 2 -ar 48000 \
+            -movflags +faststart -shortest "out/${NAME}.mp4"
+          ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate,nb_frames -of default=nw=1 "out/${NAME}.mp4" | tee out/probe.txt
+          cat out/probe.txt >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload MP4 artifact
         uses: actions/upload-artifact@v4
         with:
-          name: study-is-illegal-short
-          path: out/study-is-illegal-short.mp4
+          name: ${{ needs.plan.outputs.name }}.mp4
+          path: out/${{ needs.plan.outputs.name }}.mp4
           retention-days: 30
+          compression-level: 0
